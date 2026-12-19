@@ -1,0 +1,14 @@
+.DS_Store
+.build/
+.swiftpm/
+DerivedData/
+xcuserdata/
+*.app/
+*.dSYM/
+*.zip
+*.log
+.env
+.env.*
+*.dmg
+*.p8
+*.p12
